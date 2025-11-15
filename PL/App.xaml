@@ -1,0 +1,36 @@
+﻿<Application x:Class="PL.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:PL"
+             StartupUri="LogIn.xaml">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="/Themes/Themes.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+            <local:ClosedCallFieldsCollection x:Key="ClosedCallFieldsCollectionKey" />
+            <local:VolunteerSortFieldsCollection x:Key="VolunteerSortFieldsCollectionKey" />
+            <local:CallTypesCollection x:Key="CallTypesCollectionKey" />
+            <local:PositionCollection x:Key="PositionCollectionKey" />
+            <local:DistanceTypesCollection x:Key="DistanceTypesCollectionKey" />
+            <local:OpenCallFieldsCollection x:Key="OpenCallFieldsCollectionKey" />
+            <local:CallSortFieldsCollection x:Key="CallSortFieldsCollectionKey"/>
+            <local:CallGroupFieldsCollection x:Key="CallGroupFieldsCollectionKey" />
+            <local:CallFilterFieldsCollection x:Key="CallFilterFieldsCollectionKey"/>
+            <local:ConvertUpdateToTrue x:Key="ConvertUpdateToTrueKey" />
+            <local:ConvertUpdateToFalse x:Key="ConvertUpdateToFalseKey"/>
+            <local:ConvertUpdateToVisible x:Key="ConvertUpdateToVisibleKey" />
+            <local:InverseBooleanConverter x:Key="InverseBooleanConverter"/>
+            <local:VolunteerStatusOption x:Key="VolunteerStatusOptionKey" />
+            <local:NullToBoolConverter x:Key="NullToBoolConverterKey" />
+            <local:ConvertAddToVisible x:Key="ConvertAddToVisibleKey" />
+            <local:BoolToVisibilityConverter x:Key="BoolToVisibilityConverter" />
+            <local:StringToVisibilityConverter x:Key="StringToVisibilityConverter" />
+            <local:StatusToVisibilityConverter x:Key="StatusToVisibilityConverter" />
+            <local:CallDeleteVisibilityConverter x:Key="CallDeleteVisibilityConverter"/>
+            <local:FieldEditPermissionConverter x:Key="FieldEditPermissionConverter"/>
+            <local:SimulatorButtonContentConverter x:Key="SimulatorButtonContentConverter"/>
+            <local:CallTypeToImageConverter x:Key="CallTypeToImageConverter"/>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

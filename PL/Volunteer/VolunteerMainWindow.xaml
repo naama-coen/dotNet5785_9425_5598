@@ -1,0 +1,141 @@
+﻿<Window x:Class="PL.Volunteer.VolunteerMainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Volunteer Dashboard"
+        Height="700" Width="950"
+        WindowStartupLocation="CenterScreen"
+        Loaded="Volunteer_Window_Loaded"
+        xmlns:helpers="clr-namespace:PL"
+        Closed="Volunteer_Window_Closed">
+
+    <Window.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="/Themes/Themes.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Window.Resources>
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <Grid Margin="20">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,0,0,20">
+                <Button Content="Call History" Height="30" Width="100" Click="HistoryButton_Click" />
+                <Button Content="Select Call" Height="30" Width="100" Click="SelectCallButton_Click"
+                        IsEnabled="{Binding IsCallSelectionEnabled}" />
+            </StackPanel>
+
+            <StackPanel Grid.Row="1" Orientation="Vertical" Margin="0">
+                <TextBlock Text="Volunteer Details" FontSize="24" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,20"/>
+
+                <Border BorderBrush="#d1d1d1" BorderThickness="1" Background="White" CornerRadius="10" Padding="20">
+                    <StackPanel>
+                        <UniformGrid Columns="2" Rows="8">
+                            <Label Content="Full Name:"/>
+                            <TextBox Text="{Binding Volunteer.FullName, UpdateSourceTrigger=PropertyChanged}"/>
+
+                            <Label Content="ID Number:"/>
+                            <TextBox Text="{Binding Volunteer.Id}" IsEnabled="False"/>
+
+                            <Label Content="Role:"/>
+                            <TextBox Text="{Binding Volunteer.Position}" IsEnabled="False"/>
+
+                            <Label Content="Email:"/>
+                            <TextBox Text="{Binding Volunteer.Email, UpdateSourceTrigger=PropertyChanged}"/>
+
+                            <Label Content="Phone:"/>
+                            <TextBox Text="{Binding Volunteer.Phone, UpdateSourceTrigger=PropertyChanged}"/>
+
+                            <Label Content="password:"/>
+                            <PasswordBox helpers:PasswordBoxAssistantHelper.BoundPassword="{Binding Volunteer.Password, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"></PasswordBox>
+
+                            <Label Content="Address:"/>
+                            <TextBox Text="{Binding Volunteer.Address, UpdateSourceTrigger=PropertyChanged}"/>
+
+                            <Label Content="Max Distance:"/>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBox Text="{Binding Volunteer.MaxDistance, UpdateSourceTrigger=PropertyChanged}" Width="80"/>
+                                <TextBlock Text="Type:" Margin="10,0,0,0" VerticalAlignment="Center"/>
+                                <ComboBox ItemsSource="{Binding DistanceTypes, UpdateSourceTrigger=PropertyChanged}" SelectedItem="{Binding Volunteer.DistanceType}" Width="120"/>
+                            </StackPanel>
+
+                            <Label Content="Active:"/>
+                            <CheckBox IsChecked="{Binding Volunteer.IsActive, UpdateSourceTrigger=PropertyChanged}" VerticalAlignment="Center"
+                                      IsEnabled="{Binding IsVolunteerCanBeInactive}"/>
+                        </UniformGrid>
+                    </StackPanel>
+                </Border>
+                <Border BorderBrush="#d1d1d1" BorderThickness="1" Background="White" CornerRadius="10" Padding="20" Margin="0,20,0,0"
+                         Visibility="{Binding IsCurrentCallVisible, Converter={StaticResource BoolToVisibilityConverter}}">
+                    <StackPanel>
+                        <TextBlock Text="Current Call In Progress" FontWeight="Bold" FontSize="18" Margin="0,0,0,10"/>
+
+                        <UniformGrid Columns="2" Rows="8" Margin="0,0,0,10">
+                            <Label Content="Call ID:"/>
+                            <TextBlock Text="{Binding Volunteer.CallInProgress.CallId}"/>
+
+                            <Label Content="Type:"/>
+                            <TextBlock Text="{Binding Volunteer.CallInProgress.CallType}"/>
+
+                            <Label Content="Description:"/>
+                            <TextBlock Text="{Binding Volunteer.CallInProgress.VerbalDescription}" TextWrapping="Wrap"/>
+
+                            <Label Content="Address:"/>
+                            <TextBlock Text="{Binding Volunteer.CallInProgress.Address}"/>
+
+                            <Label Content="Opened:"/>
+                            <TextBlock Text="{Binding Volunteer.CallInProgress.OpenTime, StringFormat={}{0:dd/MM/yyyy HH:mm}}"/>
+
+                            <Label Content="Max Finish:"/>
+                            <TextBlock Text="{Binding Volunteer.CallInProgress.MaxTimeFinishCall, StringFormat={}{0:dd/MM/yyyy HH:mm}}"/>
+
+                            <Label Content="Status:"/>
+                            <TextBlock Text="{Binding Volunteer.CallInProgress.Status}"/>
+
+                            <Label Content="Distance (km):"/>
+                            <TextBlock Text="{Binding Volunteer.CallInProgress.DistanceFromVolunteer, StringFormat=N2}"/>
+                        </UniformGrid>
+
+                        <Label Content="Assignment History:" FontWeight="Bold" Margin="0,10,0,5"/>
+
+                        <ScrollViewer MinHeight="50" MaxHeight="300" VerticalScrollBarVisibility="Auto">
+                            <DataGrid ItemsSource="{Binding CurrentCall.callAssignInList}"
+                                      AutoGenerateColumns="False"
+                                      CanUserAddRows="False"
+                                      CanUserDeleteRows="False"
+                                      IsReadOnly="True"
+                                      Background="WhiteSmoke"
+                                      BorderThickness="1"
+                                      HeadersVisibility="Column"
+                                      HorizontalAlignment="Stretch"
+                                      Margin="0,10,0,0">
+                                <DataGrid.Columns>
+                                    <DataGridTextColumn Header="Volunteer ID" Binding="{Binding VolunteerId}" Width="100"/>
+                                    <DataGridTextColumn Header="Volunteer Name" Binding="{Binding FullName}" Width="150"/>
+                                    <DataGridTextColumn Header="Start Time" Binding="{Binding EntryTimeForTreatment, StringFormat=dd/MM/yyyy HH:mm}" Width="150"/>
+                                    <DataGridTextColumn Header="End Time" Binding="{Binding ActualTreatmentEndTime, StringFormat=dd/MM/yyyy HH:mm}" Width="150"/>
+                                    <DataGridTextColumn Header="End Type" Binding="{Binding TreatmentFinishType}" Width="150"/>
+                                </DataGrid.Columns>
+                            </DataGrid>
+                        </ScrollViewer>
+
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,15,0,0">
+                            <Button Content="Finish Call" Height="30" Width="100" Click="FinishCallButton_Click"/>
+                            <Button Content="Cancel Call" Height="30" Width="100" Click="CancelCallButton_Click"/>
+                        </StackPanel>
+                    </StackPanel>
+                </Border>
+
+            </StackPanel>
+
+            <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,30,0,0">
+                <Button Content="Update" Height="30" Width="100" Click="UpdateButton_Click"/>
+            </StackPanel>
+        </Grid>
+    </ScrollViewer>
+</Window>

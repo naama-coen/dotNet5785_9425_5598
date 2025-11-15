@@ -1,0 +1,156 @@
+﻿<Window x:Class="PL.Call.CallListWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PL.Call"
+        mc:Ignorable="d"
+        Title="CallListWindow"
+        Height="560"
+        Width="1135"
+        Loaded="Window_Loaded"
+        Closed="Window_Closed"
+        DataContext="{Binding RelativeSource={RelativeSource Mode=Self}}">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,0,0,10">
+            <Label Content="Sort by:" VerticalAlignment="Center" Margin="5"/>
+            <ComboBox Width="120"
+                  ItemsSource="{StaticResource CallSortFieldsCollectionKey}"
+                  SelectedValue="{Binding SortField, Mode=TwoWay}"
+                  SelectedValuePath="."
+                  SelectionChanged="SortFieldComboBox_SelectionChanged"
+                  Margin="5"/>
+
+            <Label Content="Group by:" VerticalAlignment="Center" Margin="5"/>
+            <ComboBox Width="120"
+                      ItemsSource="{StaticResource CallGroupFieldsCollectionKey}"
+                      SelectedValue="{Binding GroupByField, Mode=TwoWay}"
+                      SelectedValuePath="."
+                      SelectionChanged="GroupByFieldComboBox_SelectionChanged"
+                      Margin="5"/>
+
+            <Label Content="Filter by:" VerticalAlignment="Center" Margin="5"/>
+            <ComboBox Width="120"
+                      ItemsSource="{StaticResource CallFilterFieldsCollectionKey}"
+                      SelectedValue="{Binding FilterField, Mode=TwoWay}"
+                      SelectedValuePath="."
+                      Margin="5"/>
+
+            <TextBox Width="120"
+                     Text="{Binding FilterValue, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                     Margin="5"/>
+            
+            <Button Content="Filter"
+                Click="FilterButton_Click"
+                Width="60"
+                Margin="5"/>
+
+            <Button Content="Reset"
+                Click="ResetButton_Click"
+                Width="60"
+                Margin="5"/>
+        </StackPanel>
+
+        <ListView Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="6"
+                  ItemsSource="{Binding CallsList}"
+                  SelectedItem="{Binding SelectedCall}"
+                  MouseDoubleClick="lsvCallsList_MouseDoubleClick"
+                  ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                  ScrollViewer.VerticalScrollBarVisibility="Auto"
+                  Background="Transparent"
+                  BorderThickness="0"
+                  Margin="0,10,0,10">
+
+            <ListView.GroupStyle>
+                <GroupStyle>
+                    <GroupStyle.HeaderTemplate>
+                        <DataTemplate>
+                            <TextBlock FontSize="16"
+                           FontWeight="Bold"
+                           Margin="10,10,0,0"
+                           Text="{Binding Name}"/>
+                        </DataTemplate>
+                    </GroupStyle.HeaderTemplate>
+                </GroupStyle>
+            </ListView.GroupStyle>
+
+            <ListView.ItemsPanel>
+                <ItemsPanelTemplate>
+                    <WrapPanel Orientation="Horizontal"/>
+                </ItemsPanelTemplate>
+            </ListView.ItemsPanel>
+
+            <ListView.ItemContainerStyle>
+                <Style TargetType="ListViewItem">
+                    <Setter Property="Padding"            Value="0"/>
+                    <Setter Property="Margin"             Value="10"/>
+                    <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+                    <Setter Property="VerticalContentAlignment"   Value="Top"/>
+                    <Setter Property="Background"         Value="Transparent"/>
+                    <Setter Property="BorderThickness"    Value="0"/>
+                </Style>
+            </ListView.ItemContainerStyle>
+
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <Border BorderBrush="LightGray" BorderThickness="1"
+                            CornerRadius="10" Padding="10" Width="250" Background="White">
+                        <StackPanel>
+                            <TextBlock FontSize="16" FontWeight="Bold"
+                                       Foreground="{StaticResource AccentBrush}" Margin="0 0 0 10">
+                                <Run Text="🚨 "/>
+                                <Run Text="{Binding CallType}"/>
+                            </TextBlock>
+
+                            <StackPanel Orientation="Horizontal" Margin="0 0 0 4">
+                                <TextBlock Text="ID:" FontWeight="SemiBold" Width="110"/>
+                                <TextBlock Text="{Binding Id}"/>
+                            </StackPanel>
+
+                            <StackPanel Orientation="Horizontal" Margin="0 0 0 4">
+                                <TextBlock Text="Status:" FontWeight="SemiBold" Width="110"/>
+                                <TextBlock Text="{Binding Status}"/>
+                            </StackPanel>
+
+                            <StackPanel Orientation="Horizontal" >
+                                <TextBlock Text="Total Allocations:" FontWeight="SemiBold" Width="110"/>
+                                <TextBlock Text="{Binding TotalAllocations}"/>
+                            </StackPanel>
+
+                            <StackPanel Orientation="Horizontal" Margin="0 0 0 4">
+                                <TextBlock Text="Opened:" FontWeight="SemiBold" Width="110"/>
+                                <TextBlock Text="{Binding OpenTime,
+                                                  StringFormat={}{0:dd/MM/yyyy HH:mm}}"/>
+                            </StackPanel>
+
+                            <StackPanel Orientation="Horizontal" Margin="0 0 0 4">
+                                <TextBlock Text="TimeFinishCall:" FontWeight="SemiBold" Width="110"/>
+                                <TextBlock Text="{Binding TotalTimeFinishCall}"/>
+                            </StackPanel>
+
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="Volunteer:" FontWeight="SemiBold" Width="110"/>
+                                <TextBlock Text="{Binding LastVolunteer}" FontWeight="Bold"/>
+                            </StackPanel>
+                        </StackPanel>
+                    </Border>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+        <Button Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="6"
+                Content="Add"
+                Width="100"
+                Height="50"
+                HorizontalAlignment="Center"
+                Click="AddButton_Click"/>
+    </Grid>
+</Window>

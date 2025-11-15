@@ -1,0 +1,85 @@
+﻿<Window x:Class="PL.Volunteer.SelectCallWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PL.Volunteer"
+        xmlns:wv2="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
+        mc:Ignorable="d"
+        Title="Select Call to Handle" Height="800" Width="1400"
+        Loaded="Window_Loaded"
+        Closed="Window_Closed"
+        DataContext="{Binding RelativeSource={RelativeSource Mode=Self}}">
+    <Grid Margin="20,0,20,20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="300"/>
+            <RowDefinition Height="380"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Grid.Column="0" Orientation="Horizontal" VerticalAlignment="Center" Margin="0">
+            <Label Content="Sort by:" VerticalAlignment="Center" Margin="0,0,0,0"/>
+            <ComboBox Width="150" SelectedValue="{Binding SortField, Mode=TwoWay}" 
+                      ItemsSource="{Binding Source={StaticResource OpenCallFieldsCollectionKey}}" 
+                      SelectionChanged="SortField_SelectionChanged"/>
+            <Label Content="Filter by Type:" VerticalAlignment="Center" Margin="15,0,0,0"/>
+            <ComboBox Width="150" SelectedValue="{Binding FilterType, Mode=TwoWay}" 
+                ItemsSource="{Binding Source={StaticResource CallTypesCollectionKey}}" 
+                SelectionChanged="FilterType_SelectionChanged"/>
+        </StackPanel>
+
+        <Grid Grid.Row="1" Margin="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="350"/>
+            </Grid.ColumnDefinitions>
+
+            <DataGrid Grid.Column="0"
+                      ItemsSource="{Binding OpenCallInList}"
+                      SelectedItem="{Binding SelectedOpenCall, Mode=TwoWay}"
+                      AutoGenerateColumns="False"
+                      CanUserAddRows="False"
+                      CanUserDeleteRows="False"
+                      Background="WhiteSmoke"
+                      BorderThickness="1"
+                      SelectionMode="Single"
+                      ScrollViewer.VerticalScrollBarVisibility="Auto"
+                      MaxHeight="350"
+                      Margin="0,0,20,0">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="50"/>
+                    <DataGridTextColumn Header="Type" Binding="{Binding CallType}" Width="120"/>
+                    <DataGridTextColumn Header="Address" Binding="{Binding Address}" Width="250"/>
+                    <DataGridTextColumn Header="Distance (km)" Binding="{Binding DistanceFromVolunteer, StringFormat=N2}" Width="100"/>
+                    <DataGridTextColumn Header="Opened" Binding="{Binding OpenTime, StringFormat=dd/MM/yyyy HH:mm}" Width="150"/>
+                    <DataGridTextColumn Header="Finish" Binding="{Binding MaxTimeFinishCall, StringFormat=dd/MM/yyyy HH:mm}" Width="150"/>
+                    <DataGridTemplateColumn Header="Select" Width="80">
+                        <DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <Button Content="Select" Click="SelectCallButton_Click"/>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+                </DataGrid.Columns>
+            </DataGrid>
+
+            <ScrollViewer Grid.Column="1" VerticalScrollBarVisibility="Auto" Margin="20,40,0,0">
+                <StackPanel Margin="0" Background="White">
+                    <TextBlock Text="Call Details:" FontWeight="Bold" FontSize="16" Margin="0,0,0,5"/>
+                    <TextBlock TextWrapping="Wrap" Height="20"><Run FontWeight="Bold" Text="Call ID: " /><Run Text="{Binding SelectedOpenCall.Id}" /></TextBlock>
+                    <TextBlock TextWrapping="Wrap" Height="20"><Run FontWeight="Bold" Text="Call Type: " /><Run Text="{Binding SelectedOpenCall.CallType}" /></TextBlock>
+                    <TextBlock TextWrapping="Wrap" Height="20"><Run FontWeight="Bold" Text="Description: " /><Run Text="{Binding SelectedOpenCall.VerbalDescription}" /></TextBlock>
+                    <TextBlock TextWrapping="Wrap" Height="20"><Run FontWeight="Bold" Text="Address: " /><Run Text="{Binding SelectedOpenCall.Address}" /></TextBlock>
+                    <TextBlock TextWrapping="Wrap" Height="20"><Run FontWeight="Bold" Text="Open Time: " /><Run Text="{Binding SelectedOpenCall.OpenTime}" /></TextBlock>
+                    <TextBlock TextWrapping="Wrap" Height="20"><Run FontWeight="Bold" Text="Max Time Finish Call: " /><Run Text="{Binding SelectedOpenCall.MaxTimeFinishCall}" /></TextBlock>
+                    <TextBlock TextWrapping="Wrap" Height="20"><Run FontWeight="Bold" Text="Distance From Volunteer: " /><Run Text="{Binding SelectedOpenCall.DistanceFromVolunteer}" /></TextBlock>
+                </StackPanel>
+            </ScrollViewer>
+        </Grid>
+
+        <wv2:WebView2 Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="2"
+              Margin="0"
+              Source="{Binding MapView}" />
+    </Grid>
+</Window>
+

@@ -1,0 +1,493 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfCall xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Call>
+    <Id>1000</Id>
+    <CType>InjuredAnimal</CType>
+    <Address>הכלנית 19, אור יהודה</Address>
+    <Latitude>32.0311021</Latitude>
+    <Longitude>34.8673573</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Injured cat found on a main street.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-10T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1001</Id>
+    <CType>WildlifeAssistance</CType>
+    <Address>הכלנית 19, אור יהודה</Address>
+    <Latitude>32.0311021</Latitude>
+    <Longitude>34.8673573</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Abandoned dog spotted tied in a yard.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-27T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1002</Id>
+    <CType>AnimalInDistress</CType>
+    <Address>הכלנית 19, אור יהודה</Address>
+    <Latitude>32.0311021</Latitude>
+    <Longitude>34.8673573</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>A rare escaped parrot landed on a tree.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-29T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1003</Id>
+    <CType>FarmAnimalAssistance</CType>
+    <Address>הכלנית 19, אור יהודה</Address>
+    <Latitude>32.0311021</Latitude>
+    <Longitude>34.8673573</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Sea turtle stuck on a polluted beach.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-30T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1004</Id>
+    <CType>InjuredPredator</CType>
+    <Address>הדקל 5, ראשון לציון</Address>
+    <Latitude>31.9711234</Latitude>
+    <Longitude>34.7894567</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>A small fox found injured in a field.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-16T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1005</Id>
+    <CType>AnimalFood</CType>
+    <Address>החרמון 12, תל אביב</Address>
+    <Latitude>32.0801234</Latitude>
+    <Longitude>34.7805678</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Horse stuck in deep mud.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-26T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1006</Id>
+    <CType>WildlifeAssistance</CType>
+    <Address>הגפן 8, ירושלים</Address>
+    <Latitude>31.7681234</Latitude>
+    <Longitude>35.2134567</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Bird with a broken wing seen in a public park.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-09T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1007</Id>
+    <CType>InjuredAnimal</CType>
+    <Address>הנרקיסים 3, חיפה</Address>
+    <Latitude>32.8191234</Latitude>
+    <Longitude>34.9914567</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>An old dog hit by a car needs help.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-31T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1008</Id>
+    <CType>AnimalInDistress</CType>
+    <Address>הדקל 10, פתח תקווה</Address>
+    <Latitude>32.0781234</Latitude>
+    <Longitude>34.8045678</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Chick that fell from its nest needs feeding.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-31T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1009</Id>
+    <CType>FarmAnimalAssistance</CType>
+    <Address>העירייה 15, באר שבע</Address>
+    <Latitude>31.2512345</Latitude>
+    <Longitude>34.7912345</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Cow trapped in a fence.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-10T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1010</Id>
+    <CType>InjuredAnimal</CType>
+    <Address>הכרמל 20, נתניה</Address>
+    <Latitude>32.3034567</Latitude>
+    <Longitude>34.856789</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Cat stuck on a high tree.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-13T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1011</Id>
+    <CType>AnimalInDistress</CType>
+    <Address>הכרמל 20, נתניה</Address>
+    <Latitude>32.3034567</Latitude>
+    <Longitude>34.856789</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Domestic rabbit abandoned in a field.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-14T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1012</Id>
+    <CType>WildlifeAssistance</CType>
+    <Address>הכרמל 20, נתניה</Address>
+    <Latitude>32.3034567</Latitude>
+    <Longitude>34.856789</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Swans trapped in a polluted lake.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-16T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1013</Id>
+    <CType>InjuredPredator</CType>
+    <Address>הכרמל 20, נתניה</Address>
+    <Latitude>32.3034567</Latitude>
+    <Longitude>34.856789</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Small dolphin caught in a fishing net.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-09T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1014</Id>
+    <CType>AnimalFood</CType>
+    <Address>הכרמל 20, נתניה</Address>
+    <Latitude>32.3034567</Latitude>
+    <Longitude>34.856789</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Injured seal found on the beach.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-19T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1015</Id>
+    <CType>WildlifeAssistance</CType>
+    <Address>הכלנית 19, אור יהודה</Address>
+    <Latitude>32.0311021</Latitude>
+    <Longitude>34.8673573</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Bird fell from a nest and is injured.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-07T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1016</Id>
+    <CType>InjuredAnimal</CType>
+    <Address>הכלנית 19, אור יהודה</Address>
+    <Latitude>32.0311021</Latitude>
+    <Longitude>34.8673573</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Baby owl found in an open field.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-27T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1017</Id>
+    <CType>AnimalInDistress</CType>
+    <Address>הכלנית 19, אור יהודה</Address>
+    <Latitude>32.0311021</Latitude>
+    <Longitude>34.8673573</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>A Neapolitan Mastiff dog stuck between rocks.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-06T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1018</Id>
+    <CType>FarmAnimalAssistance</CType>
+    <Address>הכלנית 19, אור יהודה</Address>
+    <Latitude>32.0311021</Latitude>
+    <Longitude>34.8673573</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Injured cat left by the roadside.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-13T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1019</Id>
+    <CType>InjuredAnimal</CType>
+    <Address>הדקל 5, ראשון לציון</Address>
+    <Latitude>31.9711234</Latitude>
+    <Longitude>34.7894567</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Injured horse seeking a place to recover.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-13T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1020</Id>
+    <CType>InjuredAnimal</CType>
+    <Address>החרמון 12, תל אביב</Address>
+    <Latitude>32.0801234</Latitude>
+    <Longitude>34.7805678</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Duck injured by a fishing net.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-05T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1021</Id>
+    <CType>WildlifeAssistance</CType>
+    <Address>הגפן 8, ירושלים</Address>
+    <Latitude>31.7681234</Latitude>
+    <Longitude>35.2134567</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Parrot with a broken wing near a residential area.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-25T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1022</Id>
+    <CType>InjuredPredator</CType>
+    <Address>הנרקיסים 3, חיפה</Address>
+    <Latitude>32.8191234</Latitude>
+    <Longitude>34.9914567</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Fox hit by a car at an intersection.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-11T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1023</Id>
+    <CType>FarmAnimalAssistance</CType>
+    <Address>הדקל 10, פתח תקווה</Address>
+    <Latitude>32.0781234</Latitude>
+    <Longitude>34.8045678</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Helpless songbird with severe injury.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-17T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1024</Id>
+    <CType>AnimalInDistress</CType>
+    <Address>העירייה 15, באר שבע</Address>
+    <Latitude>31.2512345</Latitude>
+    <Longitude>34.7912345</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Mongoose escaped from a zoo and got injured.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-07T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1025</Id>
+    <CType>WildlifeAssistance</CType>
+    <Address>הכרמל 20, נתניה</Address>
+    <Latitude>32.3034567</Latitude>
+    <Longitude>34.856789</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Sick dog wandering in an abandoned field.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-12T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1026</Id>
+    <CType>InjuredAnimal</CType>
+    <Address>הכרמל 20, נתניה</Address>
+    <Latitude>32.3034567</Latitude>
+    <Longitude>34.856789</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Wild boar hit by a car.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-17T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1027</Id>
+    <CType>AnimalFood</CType>
+    <Address>הכרמל 20, נתניה</Address>
+    <Latitude>32.3034567</Latitude>
+    <Longitude>34.856789</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Injured mouse looking for help.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-24T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1028</Id>
+    <CType>InjuredAnimal</CType>
+    <Address>הכרמל 20, נתניה</Address>
+    <Latitude>32.3034567</Latitude>
+    <Longitude>34.856789</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Animal in distress after an earthquake.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-09T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1029</Id>
+    <CType>WildlifeAssistance</CType>
+    <Address>הכרמל 20, נתניה</Address>
+    <Latitude>32.3034567</Latitude>
+    <Longitude>34.856789</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Injured rat in a central street.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-17T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1030</Id>
+    <CType>AnimalInDistress</CType>
+    <Address>הכלנית 19, אור יהודה</Address>
+    <Latitude>32.0311021</Latitude>
+    <Longitude>34.8673573</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Pigeon with a broken leg.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-06T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1031</Id>
+    <CType>InjuredPredator</CType>
+    <Address>הכלנית 19, אור יהודה</Address>
+    <Latitude>32.0311021</Latitude>
+    <Longitude>34.8673573</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Mountain horse slid down to a road.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-10T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1032</Id>
+    <CType>FarmAnimalAssistance</CType>
+    <Address>הכלנית 19, אור יהודה</Address>
+    <Latitude>32.0311021</Latitude>
+    <Longitude>34.8673573</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Giraffe stuck in a minefield.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-12T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1033</Id>
+    <CType>WildlifeAssistance</CType>
+    <Address>הכלנית 19, אור יהודה</Address>
+    <Latitude>32.0311021</Latitude>
+    <Longitude>34.8673573</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Young chimpanzee found in a forest.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-16T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1034</Id>
+    <CType>InjuredAnimal</CType>
+    <Address>הדקל 5, ראשון לציון</Address>
+    <Latitude>31.9711234</Latitude>
+    <Longitude>34.7894567</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Panda seen injured in a nature reserve.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-15T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1035</Id>
+    <CType>AnimalFood</CType>
+    <Address>החרמון 12, תל אביב</Address>
+    <Latitude>32.0801234</Latitude>
+    <Longitude>34.7805678</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Hippopotamus found in a city pool.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-15T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1036</Id>
+    <CType>InjuredAnimal</CType>
+    <Address>הגפן 8, ירושלים</Address>
+    <Latitude>31.7681234</Latitude>
+    <Longitude>35.2134567</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Ferret lost its way home.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-17T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1038</Id>
+    <CType>FarmAnimalAssistance</CType>
+    <Address>הדקל 10, פתח תקווה</Address>
+    <Latitude>32.0781234</Latitude>
+    <Longitude>34.8045678</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Polar bear trapped in a fishing net.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-09T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1039</Id>
+    <CType>WildlifeAssistance</CType>
+    <Address>העירייה 15, באר שבע</Address>
+    <Latitude>31.2512345</Latitude>
+    <Longitude>34.7912345</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Monkey looking for food on the street.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-08T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1040</Id>
+    <CType>InjuredAnimal</CType>
+    <Address>החרמון 12, תל אביב</Address>
+    <Latitude>32.0801234</Latitude>
+    <Longitude>34.7805678</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Crocodile in distress on the shore.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-11T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1041</Id>
+    <CType>FarmAnimalAssistance</CType>
+    <Address>הגפן 8, ירושלים</Address>
+    <Latitude>31.7681234</Latitude>
+    <Longitude>35.2134567</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Electric mouse searching for a quiet place.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-20T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1042</Id>
+    <CType>WildlifeAssistance</CType>
+    <Address>הנרקיסים 3, חיפה</Address>
+    <Latitude>32.8191234</Latitude>
+    <Longitude>34.9914567</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Hedgehog looking sick and tired.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-24T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1043</Id>
+    <CType>InjuredPredator</CType>
+    <Address>הדקל 10, פתח תקווה</Address>
+    <Latitude>32.0781234</Latitude>
+    <Longitude>34.8045678</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Mare injured during a protest.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-20T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1044</Id>
+    <CType>AnimalFood</CType>
+    <Address>העירייה 15, באר שבע</Address>
+    <Latitude>31.2512345</Latitude>
+    <Longitude>34.7912345</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Camel stuck in the sand.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-31T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1045</Id>
+    <CType>InjuredAnimal</CType>
+    <Address>הכרמל 20, נתניה</Address>
+    <Latitude>32.3034567</Latitude>
+    <Longitude>34.856789</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Mouse harmed in a public sewer.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-15T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1048</Id>
+    <CType>InjuredPredator</CType>
+    <Address>הכרמל 20, נתניה</Address>
+    <Latitude>32.3034567</Latitude>
+    <Longitude>34.856789</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Deer killed in a road accident.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-05T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1046</Id>
+    <CType>AbandonedAnimal</CType>
+    <Address>הכרמל 20, נתניה</Address>
+    <Latitude>32.3034567</Latitude>
+    <Longitude>34.856789</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Tiger in critical condition after a fight with a predator.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-10T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1049</Id>
+    <CType>AnimalInDistress</CType>
+    <Address>הכלנית 9, אור יהודה</Address>
+    <Latitude>32.0311021</Latitude>
+    <Longitude>34.8673573</Longitude>
+    <OpenTime>2025-07-03T18:13:48</OpenTime>
+    <VerbalDescription>desc</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-05T00:00:00</MaxTimeFinishCall>
+  </Call>
+  <Call>
+    <Id>1047</Id>
+    <CType>FarmAnimalAssistance</CType>
+    <Address>הכרמל 20, נתניה</Address>
+    <Latitude>32.325399</Latitude>
+    <Longitude>34.8556879</Longitude>
+    <OpenTime>2025-07-03T00:00:00</OpenTime>
+    <VerbalDescription>Panda hurt in a forest fire.</VerbalDescription>
+    <MaxTimeFinishCall>2025-07-07T00:00:00</MaxTimeFinishCall>
+  </Call>
+</ArrayOfCall>
